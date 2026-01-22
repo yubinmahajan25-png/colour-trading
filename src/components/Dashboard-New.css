@@ -1,0 +1,907 @@
+/* Modern Dashboard Styles */
+.dashboard-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #e3f2fd, #ffffff);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Header */
+.dashboard-header {
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1976d2;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-btn {
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: #f59e0b;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.header-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Main Wrapper */
+.main-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+  flex: 1;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* VIP Banner */
+.vip-banner {
+  background: linear-gradient(135deg, #f59e0b, #f97316, #f59e0b);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(245, 158, 11, 0.3);
+}
+
+.vip-decoration {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 200px;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  margin-right: -100px;
+  margin-top: -100px;
+}
+
+.vip-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.vip-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.vip-title {
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.vip-levels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.vip-column {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.vip-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding: 4px 0;
+}
+
+.level-label {
+  font-weight: bold;
+}
+
+.level-amount {
+  color: #fef3c7;
+}
+
+/* New Game Banner */
+.new-game-banner {
+  background: linear-gradient(135deg, #dc2626, #f97316);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(220, 38, 38, 0.3);
+}
+
+.new-game-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.new-game-info {
+  color: white;
+}
+
+.game-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.popular-badge {
+  background: #dc2626;
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.game-icon {
+  font-size: 96px;
+}
+
+/* Warning Banner */
+.warning-banner {
+  background: #fef3c7;
+  border-left: 4px solid #f59e0b;
+  padding: 16px;
+  margin-bottom: 24px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.warning-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.warning-icon {
+  color: #f59e0b;
+  font-size: 20px;
+}
+
+.warning-text {
+  font-size: 14px;
+  color: #374151;
+}
+
+.detail-button {
+  background: #f59e0b;
+  color: white;
+  padding: 8px 24px;
+  border-radius: 20px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.detail-button:hover {
+  background: #d97706;
+}
+
+/* Categories */
+.categories-section {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.category-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 80px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+  background: white;
+  color: #6b7280;
+}
+
+.category-btn:hover {
+  background: #f3f4f6;
+}
+
+.category-btn.active {
+  background: #1976d2;
+  color: white;
+}
+
+.category-icon {
+  font-size: 32px;
+}
+
+.category-text {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Game Sections */
+.game-section {
+  margin-bottom: 24px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.section-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-icon {
+  font-size: 32px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.section-count {
+  background: #e5e7eb;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.section-nav {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-arrow {
+  background: #f59e0b;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+/* Games Grid */
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.game-card {
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+}
+
+.game-image {
+  position: relative;
+  aspect-ratio: 16/9;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.game-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.game-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+}
+
+.game-name {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  color: white;
+  font-size: 36px;
+  font-weight: 900;
+  z-index: 10;
+}
+
+.game-brand {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  z-index: 10;
+}
+
+/* Dragons Banner */
+.dragons-banner {
+  background: linear-gradient(135deg, #1e40af, #1e3a8a);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(30, 64, 175, 0.3);
+}
+
+.dragons-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dragon-visual {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.dragon-icon {
+  font-size: 96px;
+}
+
+.dragon-info {
+  color: white;
+}
+
+.strike-number {
+  font-size: 80px;
+  font-weight: 900;
+  color: #f59e0b;
+  margin-bottom: 4px;
+}
+
+.strike-text {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.strike-desc {
+  font-size: 14px;
+}
+
+.dragons-btn {
+  background: #dc2626;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 20px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.dragons-btn:hover {
+  background: #b91c1c;
+}
+
+/* Slot Cards */
+.slot-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.slot-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.slot-image {
+  position: relative;
+}
+
+.rtp-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: #f59e0b;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 6px;
+  z-index: 10;
+}
+
+.slot-image img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.slot-info {
+  padding: 12px;
+  background: linear-gradient(135deg, #fcd34d, #f59e0b);
+}
+
+.slot-name {
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.slot-brand {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* Casino Cards */
+.casino-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.casino-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.casino-image {
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+
+.casino-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.casino-image img:hover {
+  transform: scale(1.1);
+}
+
+.casino-name {
+  padding: 12px;
+  background: linear-gradient(135deg, #ef4444, #ec4899);
+  font-weight: bold;
+  font-size: 14px;
+  text-align: center;
+  color: white;
+}
+
+/* Fishing Cards */
+.fishing-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.fishing-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.fishing-image {
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+
+.fishing-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.fishing-image img:hover {
+  transform: scale(1.1);
+}
+
+.fishing-name {
+  padding: 12px;
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  font-weight: bold;
+  font-size: 14px;
+  text-align: center;
+  color: white;
+}
+
+/* Winners Section */
+.winners-section {
+  margin-bottom: 24px;
+}
+
+.winners-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.winner-card {
+  background: linear-gradient(135deg, #fcd34d, #f59e0b);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.winner-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.winner-avatar {
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #f59e0b;
+}
+
+.winner-details {
+  color: white;
+}
+
+.winner-name {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.winner-game {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.winner-amount {
+  text-align: right;
+}
+
+.amount {
+  font-size: 20px;
+  font-weight: bold;
+  color: #dc2626;
+}
+
+.amount-label {
+  font-size: 12px;
+  color: #374151;
+}
+
+/* Earnings Section */
+.earnings-section {
+  margin-bottom: 24px;
+}
+
+.earnings-list {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.earner-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.earner-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rank-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+}
+
+.rank-badge.rank-1 {
+  background: #f59e0b;
+}
+
+.rank-badge.rank-2 {
+  background: #9ca3af;
+}
+
+.rank-badge.rank-3 {
+  background: #f97316;
+}
+
+.earner-details {
+  color: #374151;
+}
+
+.earner-name {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.earner-rank {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.earner-amount {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1976d2;
+}
+
+/* Bottom Navigation */
+.bottom-navigation {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+  border-top: 1px solid #e5e7eb;
+  z-index: 1000;
+}
+
+.nav-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: all 0.3s;
+  border-radius: 8px;
+  color: #9ca3af;
+}
+
+.nav-item.active {
+  color: #f59e0b;
+}
+
+.nav-item.special {
+  position: relative;
+  margin-top: -24px;
+}
+
+.nav-icon {
+  font-size: 24px;
+}
+
+.nav-label {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.bonus-icon {
+  background: linear-gradient(135deg, #f59e0b, #f97316);
+  border-radius: 50%;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+.bonus-text {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .main-wrapper {
+    padding: 12px 8px;
+  }
+  
+  .vip-banner {
+    padding: 16px 12px;
+    margin-bottom: 16px;
+  }
+  
+  .vip-title {
+    font-size: 24px;
+  }
+  
+  .vip-avatar {
+    width: 48px;
+    height: 48px;
+  }
+  
+  .vip-levels {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .new-game-banner {
+    padding: 16px 12px;
+    margin-bottom: 16px;
+  }
+  
+  .game-title {
+    font-size: 24px;
+  }
+  
+  .game-icon {
+    font-size: 64px;
+  }
+  
+  .categories-section {
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  
+  .category-btn {
+    min-width: 60px;
+    padding: 8px;
+  }
+  
+  .category-icon {
+    font-size: 24px;
+  }
+  
+  .games-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  
+  .dragon-icon {
+    font-size: 64px;
+  }
+  
+  .strike-number {
+    font-size: 48px;
+  }
+  
+  .dragons-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-wrapper {
+    padding: 8px 6px;
+    padding-bottom: 100px;
+  }
+  
+  .header-content {
+    padding: 10px 12px;
+  }
+  
+  .logo-text {
+    font-size: 20px;
+  }
+  
+  .vip-banner {
+    padding: 12px 8px;
+  }
+  
+  .vip-title {
+    font-size: 20px;
+  }
+  
+  .new-game-banner {
+    padding: 12px 8px;
+  }
+  
+  .game-title {
+    font-size: 20px;
+  }
+  
+  .game-icon {
+    font-size: 48px;
+  }
+  
+  .games-grid {
+    gap: 8px;
+  }
+  
+  .game-name {
+    font-size: 24px;
+    bottom: 8px;
+    left: 8px;
+  }
+  
+  .dragons-banner {
+    padding: 16px 8px;
+  }
+  
+  .dragon-icon {
+    font-size: 48px;
+  }
+  
+  .strike-number {
+    font-size: 36px;
+  }
+  
+  .strike-text {
+    font-size: 14px;
+  }
+}

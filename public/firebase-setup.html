@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Firebase Setup Helper</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #ff6b35; }
+        .step { background: #f9f9f9; padding: 15px; margin: 15px 0; border-left: 4px solid #ff6b35; }
+        .config-box { background: #2d2d2d; color: #f8f8f2; padding: 15px; border-radius: 5px; overflow-x: auto; }
+        .highlight { background: yellow; color: black; padding: 2px 4px; }
+        a { color: #ff6b35; text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+        .warning { background: #fff3cd; border: 1px solid #ffeaa7; padding: 10px; border-radius: 5px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔥 Firebase SMS Integration Setup</h1>
+        <p>Follow these steps to get Firebase SMS working with your trading app:</p>
+
+        <div class="step">
+            <h3>Step 1: Create Firebase Project</h3>
+            <p>1. Go to <a href="https://console.firebase.google.com/" target="_blank">Firebase Console</a></p>
+            <p>2. Click <strong>"Add project"</strong></p>
+            <p>3. Name it: <code>trading-app</code> or any name you prefer</p>
+            <p>4. Continue through the setup (Analytics optional)</p>
+        </div>
+
+        <div class="step">
+            <h3>Step 2: Enable Phone Authentication</h3>
+            <p>1. In your Firebase project, click <strong>"Authentication"</strong> in left sidebar</p>
+            <p>2. Click <strong>"Get started"</strong></p>
+            <p>3. Go to <strong>"Sign-in method"</strong> tab</p>
+            <p>4. Click <strong>"Phone"</strong> and toggle it <strong>ON</strong></p>
+            <p>5. Click <strong>"Save"</strong></p>
+        </div>
+
+        <div class="step">
+            <h3>Step 3: Register Web App</h3>
+            <p>1. In Firebase Console, click the <strong>Web icon (< />)</strong></p>
+            <p>2. App nickname: <code>trading-web-app</code></p>
+            <p>3. <strong>Don't</strong> check Firebase Hosting</p>
+            <p>4. Click <strong>"Register app"</strong></p>
+        </div>
+
+        <div class="step">
+            <h3>Step 4: Copy Configuration</h3>
+            <p>You'll see a config object like this:</p>
+            <div class="config-box">
+const firebaseConfig = {
+  apiKey: "<span class="highlight">copy this value</span>",
+  authDomain: "<span class="highlight">copy this value</span>",
+  projectId: "<span class="highlight">copy this value</span>",
+  storageBucket: "<span class="highlight">copy this value</span>",
+  messagingSenderId: "<span class="highlight">copy this value</span>",
+  appId: "<span class="highlight">copy this value</span>"
+};
+            </div>
+        </div>
+
+        <div class="step">
+            <h3>Step 5: Update Your Code</h3>
+            <p>1. Open <code>src/firebase.js</code> in VS Code</p>
+            <p>2. Replace the placeholder values with your actual Firebase config</p>
+            <p>3. Save the file</p>
+        </div>
+
+        <div class="warning">
+            <strong>⚠️ Important:</strong> 
+            <ul>
+                <li>Free plan: 10 SMS verifications per day</li>
+                <li>Test numbers can be added for unlimited testing</li>
+                <li>Works globally with any phone number</li>
+                <li>No credit card required for testing</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3>Step 6: Test It!</h3>
+            <p>1. Go to <a href="http://localhost:5174" target="_blank">http://localhost:5174</a></p>
+            <p>2. Enter your phone number with country code (e.g., +919876543210)</p>
+            <p>3. Click "Send OTP"</p>
+            <p>4. Check your phone for SMS!</p>
+            <p>5. Enter the OTP and click "Verify"</p>
+        </div>
+
+        <h3>🎉 That's it! Your app will send REAL SMS messages!</h3>
+        
+        <p><strong>Need help?</strong> Check the browser console (F12) for any error messages.</p>
+    </div>
+</body>
+</html>
